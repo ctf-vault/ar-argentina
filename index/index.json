@@ -1,4 +1,259 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "EKOPARTY 2024",
+          "path": "competitions/ekoparty/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-001",
+                  "name": "EKOGPT_1",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/001-ekogpt-1",
+                  "slug": "001-ekogpt-1"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-002",
+                  "name": "EKOGPT_2",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/002-ekogpt-2",
+                  "slug": "002-ekogpt-2"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-003",
+                  "name": "EKOGPT_3",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/003-ekogpt-3",
+                  "slug": "003-ekogpt-3"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-004",
+                  "name": "EKOGPT_4",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/004-ekogpt-4",
+                  "slug": "004-ekogpt-4"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-005",
+                  "name": "EKOGPT_5",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/005-ekogpt-5",
+                  "slug": "005-ekogpt-5"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-006",
+                  "name": "EKOGPT_6",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/006-ekogpt-6",
+                  "slug": "006-ekogpt-6"
+                },
+                {
+                  "category": "ai",
+                  "id": "ekoparty-2024-main-ai-007",
+                  "name": "EKOGPT_7",
+                  "path": "competitions/ekoparty/2024/rounds/main/ai/007-ekogpt-7",
+                  "slug": "007-ekogpt-7"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-001",
+                  "name": "Archilochus",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/001-archilochus",
+                  "slug": "001-archilochus"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-002",
+                  "name": "Clearness",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/002-clearness",
+                  "slug": "002-clearness"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-003",
+                  "name": "Intercepted",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/003-intercepted",
+                  "slug": "003-intercepted"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-004",
+                  "name": "Julius",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/004-julius",
+                  "slug": "004-julius"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-005",
+                  "name": "Reuse",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/005-reuse",
+                  "slug": "005-reuse"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-006",
+                  "name": "Secrets",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/006-secrets",
+                  "slug": "006-secrets"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-007",
+                  "name": "Token",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/007-token",
+                  "slug": "007-token"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ekoparty-2024-main-crypto-008",
+                  "name": "Viktor",
+                  "path": "competitions/ekoparty/2024/rounds/main/crypto/008-viktor",
+                  "slug": "008-viktor"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ekoparty-2024-main-forensics-001",
+                  "name": "State",
+                  "path": "competitions/ekoparty/2024/rounds/main/forensics/001-state",
+                  "slug": "001-state"
+                },
+                {
+                  "category": "misc",
+                  "id": "ekoparty-2024-main-misc-001",
+                  "name": "Faraday",
+                  "path": "competitions/ekoparty/2024/rounds/main/misc/001-faraday",
+                  "slug": "001-faraday"
+                },
+                {
+                  "category": "misc",
+                  "id": "ekoparty-2024-main-misc-002",
+                  "name": "Kulkan_1",
+                  "path": "competitions/ekoparty/2024/rounds/main/misc/002-kulkan-1",
+                  "slug": "002-kulkan-1"
+                },
+                {
+                  "category": "programming",
+                  "id": "ekoparty-2024-main-programming-001",
+                  "name": "Delta",
+                  "path": "competitions/ekoparty/2024/rounds/main/programming/001-delta",
+                  "slug": "001-delta"
+                },
+                {
+                  "category": "programming",
+                  "id": "ekoparty-2024-main-programming-002",
+                  "name": "Titan",
+                  "path": "competitions/ekoparty/2024/rounds/main/programming/002-titan",
+                  "slug": "002-titan"
+                },
+                {
+                  "category": "programming",
+                  "id": "ekoparty-2024-main-programming-003",
+                  "name": "Ultimate",
+                  "path": "competitions/ekoparty/2024/rounds/main/programming/003-ultimate",
+                  "slug": "003-ultimate"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-001",
+                  "name": "Cryptor",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/001-cryptor",
+                  "slug": "001-cryptor"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-002",
+                  "name": "Erased",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/002-erased",
+                  "slug": "002-erased"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-003",
+                  "name": "FandF",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/003-fandf",
+                  "slug": "003-fandf"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-004",
+                  "name": "Hammer",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/004-hammer",
+                  "slug": "004-hammer"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-005",
+                  "name": "InMemory",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/005-inmemory",
+                  "slug": "005-inmemory"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-006",
+                  "name": "Invisible",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/006-invisible",
+                  "slug": "006-invisible"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-007",
+                  "name": "Sniffme",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/007-sniffme",
+                  "slug": "007-sniffme"
+                },
+                {
+                  "category": "rev",
+                  "id": "ekoparty-2024-main-rev-008",
+                  "name": "Toretto",
+                  "path": "competitions/ekoparty/2024/rounds/main/rev/008-toretto",
+                  "slug": "008-toretto"
+                },
+                {
+                  "category": "stego",
+                  "id": "ekoparty-2024-main-stego-001",
+                  "name": "Parity",
+                  "path": "competitions/ekoparty/2024/rounds/main/stego/001-parity",
+                  "slug": "001-parity"
+                },
+                {
+                  "category": "stego",
+                  "id": "ekoparty-2024-main-stego-002",
+                  "name": "Snowing",
+                  "path": "competitions/ekoparty/2024/rounds/main/stego/002-snowing",
+                  "slug": "002-snowing"
+                },
+                {
+                  "category": "stego",
+                  "id": "ekoparty-2024-main-stego-003",
+                  "name": "Spammer",
+                  "path": "competitions/ekoparty/2024/rounds/main/stego/003-spammer",
+                  "slug": "003-spammer"
+                },
+                {
+                  "category": "stego",
+                  "id": "ekoparty-2024-main-stego-004",
+                  "name": "Welcom",
+                  "path": "competitions/ekoparty/2024/rounds/main/stego/004-welcom",
+                  "slug": "004-welcom"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "ekoparty",
+      "name": "EKOPARTY",
+      "path": "competitions/ekoparty"
+    }
+  ],
   "schema_version": "1.0"
 }
