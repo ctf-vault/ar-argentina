@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ekoparty
+name: EKOPARTY
+country: AR
+organizer:
+  name: NULL Life
+  website: null
+website: https://ctf.ekoparty.org/
+description: EKOPARTY is a capture-the-flag competition organised by NULL Life. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/121/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2507
+  url: https://ctftime.org/event/2507/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/EKOPARTY
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
