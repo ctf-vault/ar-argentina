@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2020
+division_id: null
+name: Main
+original_name: '2020'
+sequence: 2
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-09-24'
+  end: '2020-09-26'
+statistics:
+  challenge_count: null
+  participant_count: 81
+references:
+- title: CTFtime event 1137
+  url: https://ctftime.org/event/1137/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'Mobile Hacking Space: EKOPARTY 2020 challenges'
+  url: https://github.com/mobilehackingspace/MHS-CTFEKO2020
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: verified
+notes: Main CTF stage. No challenge materials are archived for this round.

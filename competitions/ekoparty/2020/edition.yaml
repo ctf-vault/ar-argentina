@@ -1,0 +1,43 @@
+schema_version: '1.0'
+id: ekoparty-2020
+competition_id: ekoparty
+year: 2020
+name: EKOPARTY CTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-09-24'
+  end: '2020-09-26'
+statistics:
+  participant_count: 81
+  challenge_count: null
+references:
+- title: CTFtime event 1137
+  url: https://ctftime.org/event/1137/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'Mobile Hacking Space: EKOPARTY 2020 challenges'
+  url: https://github.com/mobilehackingspace/MHS-CTFEKO2020
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKOPARTY 2020 pre-CTF scoreboard (archived)
+  url: https://web.archive.org/web/20200804172650/https://ctf.ekoparty.org/prectf-scoreboard
+  type: official_website
+  accessed: '2026-12-13'
+- title: Ekoparty 2020 PRE-CTF writeups (maurom)
+  url: https://github.com/maurom/ekoparty-prectf-2020-writeups
+  type: writeup
+  accessed: '2026-12-13'
+- title: Main CTF 2024 announcement (main CTF credited to NullLife for the tenth
+    consecutive year)
+  url: https://ekoparty.org/2024/10/09/main-ctf-2024/
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. A separate online pre-CTF published by NULL Life and
+  GH Security Lab is recorded under the prectf round. The edition dates are the main
+  CTF dates from CTFtime. The official Main CTF 2024 announcement states that 2024
+  was the tenth consecutive year in which NullLife ran the main CTF, which implies
+  a main CTF in every year from 2015 through 2024. The main CTF companion challenge
+  repository publishes no license and little content, so challenge files were not
+  imported.

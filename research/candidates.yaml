@@ -1,2 +1,188 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+candidates:
+- name: EKOPARTY CTF 2014
+  possible_id: ekoparty-2014
+  status: needs_scope_review
+  reason: >-
+    The archived 2018 Ekoparty CTF page lists NULL Life as the 2014 winner, and a
+    separate 2014 pre-CTF ran on prectf.ekoparty.org with five web levels from 2014-10-04
+    to 2014-10-19 and roughly 1350 players. The pre-CTF page refers to a CTF played
+    during the conference, but it credits the pre-CTF to CSIETE, a separate security
+    organization, and the results announcement uses Colombian time. The 2014 main CTF
+    organizer and dates are not established, and it is unresolved whether the event
+    was organized by an Argentine entity or produced by CSIETE. The current EKOPARTY
+    series record names NULL Life as organizer from 2015 onward.
+  next_steps:
+  - Find a 2014 main CTF announcement, scoreboard, or participant writeups.
+  - Establish the 2014 main CTF organizer, dates, and relationship to CSIETE.
+  - Determine whether the event falls within the Argentine-organizer scope.
+  references:
+  - title: PRE CTF EKOPARTY 2014 (archived)
+    url: https://web.archive.org/web/20141006031912/http://prectf.ekoparty.org/
+    type: official_website
+    accessed: '2026-12-13'
+  - title: Ganadores del Pre-CTF de la ekoparty 10 (archived)
+    url: https://web.archive.org/web/20141116081720/http://blog.ekoparty.org/2014/10/ganadores-del-pre-ctf-de-la-ekoparty-10.html
+    type: organizer_announcement
+    accessed: '2026-12-13'
+  - title: EKOPARTY 2018 CTF page listing 2014 winners (archived)
+    url: https://web.archive.org/web/20180610001029/http://ekoparty.org/ctf.php
+    type: official_website
+    accessed: '2026-12-13'
+  - title: CTFtime EKOPARTY competition page
+    url: https://ctftime.org/ctf/121/
+    type: third_party_archive
+    accessed: '2026-12-13'
+- name: EKOPARTY CTF 2013
+  possible_id: ekoparty-2013
+  status: needs_scope_review
+  reason: >-
+    The official Ekoparty blog announced an onsite "CTF ekoparty2013" with 18 jeopardy
+    challenges in several categories, worth 100, 300, or 500 points, plus attack and
+    defense scoring, and the official conference site published a ctf-signup.php
+    registration page. This is strong evidence that a CTF was held at the 2013 conference,
+    but neither source names the organizer, and no scoreboard or challenge archive was
+    found. It is unresolved whether the event was organized by an Argentine entity,
+    and whether it belongs to the same series as the later NULL Life CTFs.
+  next_steps:
+  - Find the 2013 CTF organizer, scoreboard, or post-event announcement.
+  - Establish the 2013 CTF dates and whether it was an open or conference-only event.
+  - Determine whether the event falls within the Argentine-organizer scope.
+  references:
+  - title: CTF ekoparty2013 (archived)
+    url: https://web.archive.org/web/20130928080634/http://blog.ekoparty.org/2013/09/ctf-ekoparty2013.html
+    type: organizer_announcement
+    accessed: '2026-12-13'
+  - title: CTF ekoparty 2013 signup page (archived)
+    url: https://web.archive.org/web/20130926221718/http://www.ekoparty.org/ctf-signup.php
+    type: official_website
+    accessed: '2026-12-13'
+  - title: 'Ganadores del Pre-CTF de la ekoparty 10 (archived), 2014'
+    url: https://web.archive.org/web/20141116081720/http://blog.ekoparty.org/2014/10/ganadores-del-pre-ctf-de-la-ekoparty-10.html
+    type: organizer_announcement
+    accessed: '2026-12-13'
+- name: EKOPARTY CTF 2025
+  possible_id: ekoparty-2025
+  status: excluded_pending_evidence
+  reason: The official Ekoparty 2025 page announces a 23-hour onsite main CTF on 2025-10-22
+    to 2025-10-24 and states that it is organized for the first time by Hack in Cariri,
+    a Brazilian community. The CTF was part of an Argentine conference, but the competition
+    itself was produced by a non-Argentine organizer, so it falls outside the archive's
+    Argentine-organizer scope.
+  next_steps:
+  - Revisit scope if the archive later decides to include Argentine conference CTFs
+    produced by foreign teams.
+  - If included, confirm whether NULL Life retained any organizational role and record
+    the event dates.
+  references:
+  - title: Ekoparty 2025 main CTF announcement
+    url: https://ekoparty.org/ekoparty-2025/
+    type: official_website
+    accessed: '2026-12-13'
+  - title: EKOPARTY 2025 CTF writeup
+    url: https://github.com/UriskLyErg/Urisk_ekoparty_2025_ctf
+    type: writeup
+    accessed: '2026-12-13'
+  - title: Binary Gecko EKOPARTY 2025 challenge
+    url: https://github.com/Binary-Gecko/ekoparty2025_challenge
+    type: third_party_archive
+    accessed: '2026-12-13'
+- name: EKOPARTY CTF 2026
+  possible_id: ekoparty-2026
+  status: excluded_pending_evidence
+  reason: The official Ekoparty 2026 announcement states that the main CTF is organized
+    by Hack in Cariri, a Brazilian community, and participant writeups date the event
+    to 2026-10-09. As with 2025, the CTF was held as part of an Argentine conference
+    but was produced by a non-Argentine organizer, so it falls outside the archive's
+    Argentine-organizer scope.
+  next_steps:
+  - Revisit scope if the archive later decides to include Argentine conference CTFs
+    produced by foreign teams.
+  - If included, confirm the official event dates and whether NULL Life retained any
+    organizational role.
+  references:
+  - title: Ekoparty Buenos Aires 2026 - Main CTF
+    url: https://ekoparty.org/2026/08/21/ekoparty-buenos-aires-2026-main-ctf/
+    type: official_website
+    accessed: '2026-12-13'
+  - title: Ekoparty 2026 CTF writeups
+    url: https://github.com/V0id47/Ekoparty2026-CTF-W0rms
+    type: writeup
+    accessed: '2026-12-13'
+  - title: Ekoparty 2026 CTF writeups and artifacts
+    url: https://github.com/Felipebc2/Ekoparty2026-CTF
+    type: writeup
+    accessed: '2026-12-13'
+- name: BuidlGuidl CTF Devconnect Argentina 2025
+  possible_id: buidlguidl-ctf-argentina-2025
+  status: excluded_pending_evidence
+  reason: The event was held in Argentina, but the organizer identified by its repository
+    is BuidlGuidl, which is not established as an Argentine entity. Under the archive
+    scope rules, an event is not included only because it was held in Argentina.
+  next_steps:
+  - Establish BuidlGuidl's organizational base and the event's official organizer.
+  - Confirm whether an Argentine organization co-organized the event.
+  references:
+  - title: BuidlGuidl CTF Argentina repository
+    url: https://github.com/BuidlGuidl/ctf-argentina
+    type: official_repository
+    accessed: '2026-12-13'
+  - title: BuidlGuidl CTF Argentina site
+    url: https://ctf-argentina.buidlguidl.com
+    type: official_website
+    accessed: '2026-12-13'
+- name: Wonderland CTF at ETHLatam Buenos Aires 2022
+  possible_id: wonderland-ctf-ethlatam-buenos-aires-2022
+  status: needs_scope_review
+  reason: A public repository documents a smart-contract CTF with six challenges hosted
+    at ETHLatam Buenos Aires 2022 and thanks Wonderland and Connext. The event was
+    held in Argentina, but the CTF appears to have been produced by Wonderland and
+    Connext, which are not established as Argentine organizations; the role of local
+    ETHLatam organizers is unknown.
+  next_steps:
+  - Identify the official ETHLatam Buenos Aires 2022 organizer and whether an Argentine
+    community co-organized the CTF.
+  - Find an event announcement, scoreboard, and dates.
+  references:
+  - title: Wonderland CTF - ETHLatam Buenos Aires 2022
+    url: https://github.com/romeroadrian/wonderland-ctf
+    type: writeup
+    accessed: '2026-12-13'
+- name: SaltaLUG CTF educativo
+  possible_id: saltalug-ctf
+  status: needs_scope_review
+  reason: >-
+    The official SaltaLUG website lists a team competition titled "CTF educativo:
+    Blue Team vs Red Team" on "Jueves 12 Dic". SaltaLUG is an Argentine community in
+    Salta, but the listing gives no year, results, or working registration and rules
+    links, and no event-specific announcement or scoreboard was found.
+  next_steps:
+  - Confirm the event year and whether it took place.
+  - Obtain the rules, scoreboard, or participant records.
+  - Establish whether this is a recurring competition suitable for an edition.
+  references:
+  - title: SaltaLUG events page
+    url: https://saltalug.org.ar/
+    type: official_website
+    accessed: '2026-12-13'
+  - title: SaltaLUG GitHub organization
+    url: https://github.com/saltalug
+    type: official_repository
+    accessed: '2026-12-13'
+- name: El Gran Concurso de Salta blockchain CTF 2025
+  possible_id: salta-blockchain-ctf-2025
+  status: needs_scope_review
+  reason: A GitHub repository published in May 2025 presents a blockchain CTF called
+    "El Gran Concurso de Salta", with SaltaCoin and PremioToken contracts deployed
+    on chain 31. It describes a contest with prizes and a winning NFT, but no organizer
+    announcement, dates, scoreboard, or participant evidence was found, and the repository
+    has no license.
+  next_steps:
+  - Identify the organizing entity and the event dates.
+  - Find an official announcement or scoreboard.
+  - Determine whether the challenge was part of a public competition.
+  references:
+  - title: 'Sixela33/ctf-salta: El Gran Concurso de Salta'
+    url: https://github.com/Sixela33/ctf-salta
+    type: official_repository
+    accessed: '2026-12-13'

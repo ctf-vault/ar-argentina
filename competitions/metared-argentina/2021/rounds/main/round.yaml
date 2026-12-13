@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: metared-argentina
+edition_year: 2021
+division_id: null
+name: Main
+original_name: MetaRed International CTF 2021 - 4th Stage
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2021-11-17'
+  end: '2021-11-18'
+statistics:
+  challenge_count: null
+  participant_count: 62
+references:
+- title: CTFtime event 1489
+  url: https://ctftime.org/event/1489/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

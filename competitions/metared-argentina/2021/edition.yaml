@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: metared-argentina-2021
+competition_id: metared-argentina
+year: 2021
+name: MetaRed International CTF 2021 - 4th Stage
+status: completed
+verification: corroborated
+dates:
+  start: '2021-11-17'
+  end: '2021-11-18'
+statistics:
+  participant_count: 62
+  challenge_count: null
+references:
+- title: CTFtime event 1489
+  url: https://ctftime.org/event/1489/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The event description states that MetaRed Argentina, with the support of the
+  Universidad Nacional de La Plata, organized this fourth stage. A MetaRed 2021 writeup
+  repository was found but is not linked here because it does not state which stage
+  its challenges belong to.

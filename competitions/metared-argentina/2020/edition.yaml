@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: metared-argentina-2020
+competition_id: metared-argentina
+year: 2020
+name: CTF Metared UNLP.EDU.AR Stage
+status: completed
+verification: corroborated
+dates:
+  start: '2020-12-02'
+  end: '2020-12-04'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 1204
+  url: https://ctftime.org/event/1204/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Argentine stage of the 2020 MetaRed CTF Championship. CTFtime lists SYPER as
+  the organizer and records zero participants; the participant count is stored as
+  null rather than zero. No challenge archive is known.

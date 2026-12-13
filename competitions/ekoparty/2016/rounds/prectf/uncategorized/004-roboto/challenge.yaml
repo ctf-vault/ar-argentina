@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: ekoparty-2016-prectf-uncategorized-004
+name: roboto
+slug: 004-roboto
+original_name: roboto
+competition_id: ekoparty
+edition_year: 2016
+division_id: null
+round_id: prectf
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null-life-ekoparty-prectf-2016
+  source_type: git
+  repository: https://github.com/NULL-Life/ekoparty-prectf-2016
+  commit: 37ea47209c58965c13d68f0ab6b8a606de4b47ed
+  original_path: challenges/roboto
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: hints.txt
+    algorithm: sha256
+    value: 2c81a30a3a6ebbe5c99ea609d394bebca09e590f15297ce11ccab159db8cc03f
+  - path: roboto
+    algorithm: sha256
+    value: a964b2c48fe9aa0109e3edf3a83396e4b07e2ae92cb46a0702c11a62936a080d
+  - path: roboto.elf
+    algorithm: sha256
+    value: 60647cc3839866a7a2b85d83e097649ae80d6eba0d2852ae86f75161d0a81392
+licensing:
+  declared_license: GPL-3.0-only
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: NULL Life - EKOPARTY PRECTF 2016
+  permission_reference: https://github.com/NULL-Life/ekoparty-prectf-2016/blob/37ea47209c58965c13d68f0ab6b8a606de4b47ed/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge directory
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016/tree/37ea47209c58965c13d68f0ab6b8a606de4b47ed/challenges/roboto
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: The organizer does not publish a category or description for this challenge,
+  so it is archived under uncategorized. Only the challenges/ directory of the official
+  repository was imported; its solutions/ directory is copyrighted by the solution
+  authors and was not copied.

@@ -1,0 +1,33 @@
+schema_version: '1.0'
+id: metared-argentina-2025
+competition_id: metared-argentina
+year: 2025
+name: MetaRed Argentina 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-12-04'
+  end: '2025-12-05'
+statistics:
+  participant_count: 95
+  challenge_count: null
+references:
+- title: CTFtime event 3003
+  url: https://ctftime.org/event/3003/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: CERTUNLP MetaRed 2025 writeups
+  url: https://github.com/S31ZUR3/CERTUNLP-MetaRed-2025-CTF
+  type: writeup
+  accessed: '2026-12-13'
+- title: CERTUNLP MetaRed 2025 writeups (Chijiro31)
+  url: https://github.com/Chijiro31/CERTUNLP-MetaRed-2025-CTF
+  type: writeup
+  accessed: '2026-12-13'
+- title: MetaRed Argentina 2025 writeup
+  url: https://github.com/H13n7uHvy/H13n7uhvy
+  type: writeup
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. Public writeup repositories are registered as sources;
+  challenge materials are not imported.

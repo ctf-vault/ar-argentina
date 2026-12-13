@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ekoparty-2023
+competition_id: ekoparty
+year: 2023
+name: EKOPARTY CTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-11-01'
+  end: '2023-11-03'
+statistics:
+  participant_count: 128
+  challenge_count: null
+references:
+- title: CTFtime event 2143
+  url: https://ctftime.org/event/2143/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'Kulkan Security: EKOPARTY 2023 challenge'
+  url: https://github.com/kulkansecurity/ctf-challenge-ekoparty-2023
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKOPARTY 2023 CTF solution
+  url: https://github.com/kevinbackhouse/ekoparty-2023-ctf
+  type: writeup
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. Individual challenge and solution repositories are registered
+  as sources, but their contents were not imported because the challenge repository
+  has no license.

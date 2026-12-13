@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: metared-argentina
+edition_year: 2024
+division_id: null
+name: Main
+original_name: MetaRed Argentina CERTUNLP 2024
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-11-08'
+  end: '2024-11-09'
+statistics:
+  challenge_count: null
+  participant_count: 30
+references:
+- title: CTFtime event 2537
+  url: https://ctftime.org/event/2537/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'sajjadium CTF Archives: MetaRed 2024'
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed/2024
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: verified
+notes: null

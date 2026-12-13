@@ -1,5 +1,761 @@
-# Registry of upstream repositories and archives.
-# Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
-schema_version: "1.0"
-repositories: []
+schema_version: '1.0'
+repositories:
+- schema_version: '1.0'
+  id: sajjadium-ctf-archives
+  name: sajjadium CTF Archives
+  source:
+    type: github
+    url: https://github.com/sajjadium/ctf-archives
+    owner: sajjadium
+    repository: ctf-archives
+    branch: main
+    commit: 6267f61925fb631caf2d51ed7b3d614a39ec1561
+    path: ctfs
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: Sajjad Arshad
+    url: https://github.com/sajjadium
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: MIT
+    redistribution: unknown
+  references:
+  - title: EKOPARTY archive directory
+    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/EKOPARTY
+    type: third_party_archive
+    accessed: '2026-12-13'
+  - title: MetaRed archive directory
+    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed
+    type: third_party_archive
+    accessed: '2026-12-13'
+  notes: The repository LICENSE is MIT (Copyright (c) 2020 Sajjad Arshad), but the
+    repository re-hosts challenges created by third parties. The license therefore
+    does not by itself establish the copyright and redistribution status of each challenge
+    directory; redistribution is recorded as unknown pending per-challenge review.
+    Only EKOPARTY 2024 has been imported by this archive so far.
+- schema_version: '1.0'
+  id: null-life-ekoparty-ctf-2015
+  name: 'NULL Life: EKOPARTY CTF 2015'
+  source:
+    type: github
+    url: https://github.com/NULL-Life/ekoparty-ctf-2015
+    owner: NULL-Life
+    repository: ekoparty-ctf-2015
+    branch: master
+    commit: a3280e22e5b153006f83ddf0d383b1b2bbcad3f1
+    path: null
+  competition_id: ekoparty
+  edition_year: 2015
+  round_id: main
+  maintainer:
+    type: organization
+    name: NULL Life
+    url: https://github.com/NULL-Life
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types: []
+  challenge_count: 0
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: AGPL-3.0-only
+    redistribution: permitted
+  references: []
+  notes: The repository contains only a README and the AGPL-3.0 license at the recorded
+    commit; no challenge files are published.
+- schema_version: '1.0'
+  id: null-life-ekoparty-prectf-2015
+  name: 'NULL Life: EKOPARTY PRECTF 2015'
+  source:
+    type: github
+    url: https://github.com/NULL-Life/ekoparty-prectf-2015
+    owner: NULL-Life
+    repository: ekoparty-prectf-2015
+    branch: master
+    commit: d03199db6382e218578d35e628664ccad9b3afec
+    path: null
+  competition_id: ekoparty
+  edition_year: 2015
+  round_id: null
+  maintainer:
+    type: organization
+    name: NULL Life
+    url: https://github.com/NULL-Life
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types: []
+  challenge_count: 0
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: AGPL-3.0-only
+    redistribution: permitted
+  references: []
+  notes: The repository contains only a README and the AGPL-3.0 license at the recorded
+    commit; no challenge files are published.
+- schema_version: '1.0'
+  id: null-life-ekoparty-prectf-2016
+  name: 'NULL Life: EKOPARTY PRECTF 2016'
+  source:
+    type: github
+    url: https://github.com/NULL-Life/ekoparty-prectf-2016
+    owner: NULL-Life
+    repository: ekoparty-prectf-2016
+    branch: master
+    commit: 37ea47209c58965c13d68f0ab6b8a606de4b47ed
+    path: challenges
+  competition_id: ekoparty
+  edition_year: 2016
+  round_id: prectf
+  maintainer:
+    type: organization
+    name: NULL Life
+    url: https://github.com/NULL-Life
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - solutions
+  challenge_count: 4
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: GPL-3.0-only
+    redistribution: permitted
+  references: []
+  notes: Official repository for the 2016 pre-CTF. The README states that solutions
+    are copyrighted by their authors, so only the four directories under challenges/
+    were imported. The GPL-3.0 license covers the challenge files distributed in the
+    repository.
+- schema_version: '1.0'
+  id: kulkan-ekoparty-2023
+  name: 'Kulkan Security: EKOPARTY 2023 challenge'
+  source:
+    type: github
+    url: https://github.com/kulkansecurity/ctf-challenge-ekoparty-2023
+    owner: kulkansecurity
+    repository: ctf-challenge-ekoparty-2023
+    branch: main
+    commit: 7763241aba92981a0d3ec54d5f4581574effad8d
+    path: null
+  competition_id: ekoparty
+  edition_year: 2023
+  round_id: main
+  maintainer:
+    type: organization
+    name: Kulkan Security
+    url: https://github.com/kulkansecurity
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: A challenge written by Kulkan Security for the EKOPARTY 2023 main CTF. No
+    license file is present, so redistribution is unknown and nothing was imported.
+- schema_version: '1.0'
+  id: kulkan-ekoparty-2024
+  name: 'Kulkan Security: EKOPARTY 2024 challenge'
+  source:
+    type: github
+    url: https://github.com/kulkansecurity/ctf-challenge-ekoparty-2024
+    owner: kulkansecurity
+    repository: ctf-challenge-ekoparty-2024
+    branch: main
+    commit: c3e51f716164da1226dea2d7d66793099ac5439a
+    path: null
+  competition_id: ekoparty
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: organization
+    name: Kulkan Security
+    url: https://github.com/kulkansecurity
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: A challenge created by Kulkan Security for the EKOPARTY 2024 main CTF. No
+    license file is present, so redistribution is unknown and nothing was imported.
+- schema_version: '1.0'
+  id: pratraut-eko2022
+  name: EKO 2022 CTF Challenges
+  source:
+    type: github
+    url: https://github.com/pratraut/eko2022
+    owner: pratraut
+    repository: eko2022
+    branch: main
+    commit: 57a1a7bf986cb23e463e3b1029acff4226da6d31
+    path: null
+  competition_id: ekoparty
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: unknown
+    name: pratraut
+    url: https://github.com/pratraut
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Solidity challenge contracts and deployment scripts for the EKO 2022 CTF.
+    No license file is present, so redistribution is unknown and nothing was imported.
+- schema_version: '1.0'
+  id: mhs-ekoparty-2020
+  name: 'Mobile Hacking Space: EKOPARTY 2020 challenges'
+  source:
+    type: github
+    url: https://github.com/mobilehackingspace/MHS-CTFEKO2020
+    owner: mobilehackingspace
+    repository: MHS-CTFEKO2020
+    branch: main
+    commit: 5e2b1d17297fc16467f38cd4994a310859e73895
+    path: null
+  competition_id: ekoparty
+  edition_year: 2020
+  round_id: main
+  maintainer:
+    type: organization
+    name: Mobile Hacking Space
+    url: https://github.com/mobilehackingspace
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Challenge materials from Mobile Hacking Space for EKOPARTY 2020. The repository
+    has no license and publishes little content, so nothing was imported.
+- schema_version: '1.0'
+  id: kevinbackhouse-ekoparty-2023
+  name: EKOPARTY 2023 CTF solution
+  source:
+    type: github
+    url: https://github.com/kevinbackhouse/ekoparty-2023-ctf
+    owner: kevinbackhouse
+    repository: ekoparty-2023-ctf
+    branch: main
+    commit: f78494d7a397dd2c2c6b3194ae1b8f4ad588214e
+    path: null
+  competition_id: ekoparty
+  edition_year: 2023
+  round_id: main
+  maintainer:
+    type: person
+    name: Kevin Backhouse
+    url: https://github.com/kevinbackhouse
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - solutions
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant solution repository; not imported.
+- schema_version: '1.0'
+  id: juancito-eko2022-solutions
+  name: EKO 2022 CTF Solutions
+  source:
+    type: github
+    url: https://github.com/juancito-dev/eko-2022-ctf-solutions
+    owner: juancito-dev
+    repository: eko-2022-ctf-solutions
+    branch: main
+    commit: 0ac7634eeac51135dd4c386d3df994f264170bd1
+    path: null
+  competition_id: ekoparty
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: person
+    name: juancito
+    url: https://github.com/juancito-dev
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - solutions
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references: []
+  notes: Participant solution repository; not imported.
+- schema_version: '1.0'
+  id: 0xjcn-eko2022
+  name: EKO 2022 CTF solutions with Ape and Vyper
+  source:
+    type: github
+    url: https://github.com/0xJCN/EKO-2022-CTF
+    owner: 0xJCN
+    repository: EKO-2022-CTF
+    branch: main
+    commit: f8a8d62ec3cfd60faae2fbb93b4fd6245b0754c2
+    path: null
+  competition_id: ekoparty
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: unknown
+    name: 0xJCN
+    url: https://github.com/0xJCN
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - solutions
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant solution repository; not imported.
+- schema_version: '1.0'
+  id: gavz-bfs-eko2019
+  name: BFS Ekoparty 2019 Exploitation Challenge
+  source:
+    type: gitlab
+    url: https://gitlab.com/gavz/BFS-Eko2019
+    owner: gavz
+    repository: BFS-Eko2019
+    branch: master
+    commit: 350b0c8c8bbc42226a3da728f5b05726898532fa
+    path: null
+  competition_id: ekoparty
+  edition_year: 2019
+  round_id: main
+  maintainer:
+    type: person
+    name: gavz
+    url: https://gitlab.com/gavz
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: 1
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: A single BFS exploitation challenge from EKOPARTY 2019; no license, not imported.
+- schema_version: '1.0'
+  id: it-sec-fail-metared
+  name: it-sec.fail MetaRed 2021 challenges
+  source:
+    type: github
+    url: https://github.com/it-sec-fail/MetaRed
+    owner: it-sec-fail
+    repository: MetaRed
+    branch: main
+    commit: 4ee5fa2bf400a8229ed470f4004ad6ba1c72c3a6
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: team
+    name: it-sec.fail
+    url: https://github.com/it-sec-fail
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories:
+  - osint
+  - stego
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Writeups and challenge files for MetaRed 2021 stego and OSINT challenges.
+    The repository does not identify the MetaRed stage, so it may not belong to the
+    Argentine stage; it has no license and was not imported.
+- schema_version: '1.0'
+  id: nullcasa-metared-2022
+  name: MetaRed stage 1 2022 writeup
+  source:
+    type: github
+    url: https://github.com/nullcasa/ctf-metared-stage1-2022
+    owner: nullcasa
+    repository: ctf-metared-stage1-2022
+    branch: main
+    commit: b601545b5c8a37399974f76171cdd695f41fe252
+    path: null
+  competition_id: metared-argentina
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: unknown
+    name: nullcasa
+    url: https://github.com/nullcasa
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: A writeup page for the first MetaRed 2022 stage; not imported.
+- schema_version: '1.0'
+  id: s31zur3-metared-2025
+  name: CERTUNLP MetaRed 2025 CTF writeups
+  source:
+    type: github
+    url: https://github.com/S31ZUR3/CERTUNLP-MetaRed-2025-CTF
+    owner: S31ZUR3
+    repository: CERTUNLP-MetaRed-2025-CTF
+    branch: main
+    commit: f45b7d17d696b90f6d11fe3a4ef667a71f9b5b6e
+    path: null
+  competition_id: metared-argentina
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: unknown
+    name: S31ZUR3
+    url: https://github.com/S31ZUR3
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant writeups for the 2025 event; not imported.
+- schema_version: '1.0'
+  id: chijiro31-metared-2025
+  name: CERTUNLP MetaRed 2025 CTF writeups (Chijiro31)
+  source:
+    type: github
+    url: https://github.com/Chijiro31/CERTUNLP-MetaRed-2025-CTF
+    owner: Chijiro31
+    repository: CERTUNLP-MetaRed-2025-CTF
+    branch: main
+    commit: 9276d12520dc7f1106e471331be3dbb360caf62c
+    path: null
+  competition_id: metared-argentina
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: unknown
+    name: Chijiro31
+    url: https://github.com/Chijiro31
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant writeups for the 2025 event; not imported.
+- schema_version: '1.0'
+  id: h13n7uhvy-metared-2025
+  name: MetaRed Argentina 2025 writeup
+  source:
+    type: github
+    url: https://github.com/H13n7uHvy/H13n7uhvy
+    owner: H13n7uHvy
+    repository: H13n7uhvy
+    branch: main
+    commit: fb9a638076987939218cb6042ba86768c4207170
+    path: null
+  competition_id: metared-argentina
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: unknown
+    name: H13n7uHvy
+    url: https://github.com/H13n7uHvy
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant writeup for the 2025 event; not imported.
+- schema_version: '1.0'
+  id: binary-gecko-ekoparty-2025
+  name: 'Binary Gecko: EKOPARTY 2025 challenge'
+  source:
+    type: github
+    url: https://github.com/Binary-Gecko/ekoparty2025_challenge
+    owner: Binary-Gecko
+    repository: ekoparty2025_challenge
+    branch: main
+    commit: 89fe662c183466117fc15b9e25ac37fff506944e
+    path: null
+  competition_id: ekoparty
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: organization
+    name: Binary Gecko
+    url: https://github.com/Binary-Gecko
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Challenge repository associated with the 2025 EKOPARTY CTF by a Berlin-based
+    company. It is recorded for the 2025 scope review; no 2025 edition has been created.
+    No license, so nothing was imported.
+- schema_version: '1.0'
+  id: urisk-ekoparty-2025
+  name: EKOPARTY 2025 CTF writeup
+  source:
+    type: github
+    url: https://github.com/UriskLyErg/Urisk_ekoparty_2025_ctf
+    owner: UriskLyErg
+    repository: Urisk_ekoparty_2025_ctf
+    branch: main
+    commit: af9f9ef06c5b2e6a0fa90b8036787354cc89c53f
+    path: null
+  competition_id: ekoparty
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: unknown
+    name: UriskLyErg
+    url: https://github.com/UriskLyErg
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant writeup used as evidence that a 2025 EKOPARTY CTF took place;
+    it references a Binary Gecko challenge.
+- schema_version: '1.0'
+  id: v0id47-ekoparty-2026
+  name: EKOPARTY 2026 CTF writeups
+  source:
+    type: github
+    url: https://github.com/V0id47/Ekoparty2026-CTF-W0rms
+    owner: V0id47
+    repository: Ekoparty2026-CTF-W0rms
+    branch: main
+    commit: f7f4025e22edc220c1638df000c9ec40eba48fd1
+    path: null
+  competition_id: ekoparty
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: unknown
+    name: V0id47
+    url: https://github.com/V0id47
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Writeup repository for the 2026 event. Its README identifies the main CTF
+    as organized by Hack in Cariri.
+- schema_version: '1.0'
+  id: felipebc2-ekoparty-2026
+  name: EKOPARTY 2026 CTF writeups and artifacts
+  source:
+    type: github
+    url: https://github.com/Felipebc2/Ekoparty2026-CTF
+    owner: Felipebc2
+    repository: Ekoparty2026-CTF
+    branch: main
+    commit: b87b06c95dcc6bbd586f42d56965d05eba94399a
+    path: null
+  competition_id: ekoparty
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: unknown
+    name: Felipebc2
+    url: https://github.com/Felipebc2
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Writeups and challenge artifacts for the 2026 event, which its README attributes
+    to Hack in Cariri and dates to 2026-10-09.
+- schema_version: '1.0'
+  id: maurom-ekoparty-prectf-2020-writeups
+  name: Ekoparty 2020 PRE-CTF writeups
+  source:
+    type: github
+    url: https://github.com/maurom/ekoparty-prectf-2020-writeups
+    owner: maurom
+    repository: ekoparty-prectf-2020-writeups
+    branch: master
+    commit: 614c5757449ffdb1a1ad99187b4a3e649f907f6e
+    path: null
+  competition_id: ekoparty
+  edition_year: 2020
+  round_id: prectf
+  maintainer:
+    type: person
+    name: maurom
+    url: https://github.com/maurom
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references: []
+  notes: Participant writeups used as evidence for the separate EKOPARTY 2020 pre-CTF.
+    The repository has no license, so nothing was imported. The writeups, not challenge
+    materials, are the reason for registering the source.

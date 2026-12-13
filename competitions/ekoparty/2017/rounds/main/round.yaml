@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2017
+division_id: null
+name: Main
+original_name: '2017'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2017-09-16'
+  end: '2017-09-17'
+statistics:
+  challenge_count: null
+  participant_count: 65
+references:
+- title: CTFtime event 483
+  url: https://ctftime.org/event/483/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: verified
+notes: Main CTF stage. No challenge materials are archived for this round.

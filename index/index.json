@@ -4,6 +4,176 @@
       "editions": [
         {
           "divisions": [],
+          "name": "EKOPARTY CTF 2015",
+          "path": "competitions/ekoparty/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2016",
+          "path": "competitions/ekoparty/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2016/rounds/main"
+            },
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "ekoparty-2016-prectf-uncategorized-001",
+                  "name": "backdoor",
+                  "path": "competitions/ekoparty/2016/rounds/prectf/uncategorized/001-backdoor",
+                  "slug": "001-backdoor"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "ekoparty-2016-prectf-uncategorized-002",
+                  "name": "codeop",
+                  "path": "competitions/ekoparty/2016/rounds/prectf/uncategorized/002-codeop",
+                  "slug": "002-codeop"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "ekoparty-2016-prectf-uncategorized-003",
+                  "name": "paranoid",
+                  "path": "competitions/ekoparty/2016/rounds/prectf/uncategorized/003-paranoid",
+                  "slug": "003-paranoid"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "ekoparty-2016-prectf-uncategorized-004",
+                  "name": "roboto",
+                  "path": "competitions/ekoparty/2016/rounds/prectf/uncategorized/004-roboto",
+                  "slug": "004-roboto"
+                }
+              ],
+              "division_id": null,
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2016",
+              "path": "competitions/ekoparty/2016/rounds/prectf"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2017",
+          "path": "competitions/ekoparty/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2018",
+          "path": "competitions/ekoparty/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2018/rounds/main"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2018",
+              "path": "competitions/ekoparty/2018/rounds/prectf"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2019",
+          "path": "competitions/ekoparty/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2020",
+          "path": "competitions/ekoparty/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2020/rounds/main"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2020",
+              "path": "competitions/ekoparty/2020/rounds/prectf"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2022",
+          "path": "competitions/ekoparty/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "EKOPARTY CTF 2023",
+          "path": "competitions/ekoparty/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ekoparty/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
           "name": "EKOPARTY 2024",
           "path": "competitions/ekoparty/2024",
           "rounds": [
@@ -253,6 +423,103 @@
       "id": "ekoparty",
       "name": "EKOPARTY",
       "path": "competitions/ekoparty"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CTF Metared UNLP.EDU.AR Stage",
+          "path": "competitions/metared-argentina/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "MetaRed International CTF 2021 - 4th Stage",
+          "path": "competitions/metared-argentina/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "MetaRed CTF Argentina 2022 - 1st Stage",
+          "path": "competitions/metared-argentina/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "MetaRed CTF Argentina 2023 - 3rd Stage",
+          "path": "competitions/metared-argentina/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "MetaRed Argentina CERTUNLP 2024",
+          "path": "competitions/metared-argentina/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "MetaRed Argentina 2025",
+          "path": "competitions/metared-argentina/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/metared-argentina/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "metared-argentina",
+      "name": "MetaRed Argentina",
+      "path": "competitions/metared-argentina"
     }
   ],
   "schema_version": "1.0"

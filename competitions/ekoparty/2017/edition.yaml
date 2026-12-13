@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: ekoparty-2017
+competition_id: ekoparty
+year: 2017
+name: EKOPARTY CTF 2017
+status: completed
+verification: verified
+dates:
+  start: '2017-09-16'
+  end: '2017-09-17'
+statistics:
+  participant_count: 65
+  challenge_count: null
+references:
+- title: CTFtime event 483
+  url: https://ctftime.org/event/483/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. No challenge archive with established redistribution
+  was found.

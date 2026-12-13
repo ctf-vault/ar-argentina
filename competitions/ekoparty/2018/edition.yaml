@@ -1,0 +1,37 @@
+schema_version: '1.0'
+id: ekoparty-2018
+competition_id: ekoparty
+year: 2018
+name: EKOPARTY CTF 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-09-26'
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: EKOPARTY 2018 CTF page (archived)
+  url: https://web.archive.org/web/20180610001029/http://ekoparty.org/ctf.php
+  type: official_website
+  accessed: '2026-12-13'
+- title: EKOPARTY CTF 2018 site (archived)
+  url: https://web.archive.org/web/20181116093404/https://ctf.ekoparty.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: EKOPARTY 2018 conference dates (archived)
+  url: https://web.archive.org/web/20180903101811/http://ekoparty.org/?lang=en_US
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime event 892 (2019), described as the fifth edition
+  url: https://ctftime.org/event/892/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. The archived official CTF page documents a one-week
+  online pre-CTF on 2018-09-12 to 2018-09-19 and names NULL Life as the current organizer.
+  The CTF site countdown targets 2018-09-26 16:00, and the conference ran 2018-09-26
+  to 2018-09-28. CTFtime has no 2018 event, but the 2019 CTFtime event describes itself
+  as the fifth edition, which corroborates a 2018 edition. No challenge archive with
+  established redistribution was found.

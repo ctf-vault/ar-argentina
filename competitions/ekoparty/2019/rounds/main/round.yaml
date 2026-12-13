@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2019
+division_id: null
+name: Main
+original_name: '2019'
+sequence: 1
+type: other
+delivery: onsite
+description: null
+dates:
+  start: '2019-09-25'
+  end: '2019-09-27'
+statistics:
+  challenge_count: null
+  participant_count: 6
+references:
+- title: CTFtime event 892
+  url: https://ctftime.org/event/892/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: BFS Ekoparty 2019 Exploitation Challenge (source)
+  url: https://gitlab.com/gavz/BFS-Eko2019
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: verified
+notes: Main CTF stage. No challenge materials are archived for this round.

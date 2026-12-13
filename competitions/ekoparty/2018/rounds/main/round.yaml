@@ -1,0 +1,31 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2018
+division_id: null
+name: Main
+original_name: '2018'
+sequence: 2
+type: other
+delivery: onsite
+description: null
+dates:
+  start: '2018-09-26'
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: EKOPARTY CTF 2018 site (archived)
+  url: https://web.archive.org/web/20181116093404/https://ctf.ekoparty.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: EKOPARTY 2018 conference dates (archived)
+  url: https://web.archive.org/web/20180903101811/http://ekoparty.org/?lang=en_US
+  type: official_website
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Main CTF stage at the Ekoparty conference. The archived CTF site lists the
+  Centro Cultural Konex in Buenos Aires and counts down to 2018-09-26 16:00. The conference
+  ran from 2018-09-26 to 2018-09-28; the CTF end date is not published. No challenge
+  materials are archived for this round.

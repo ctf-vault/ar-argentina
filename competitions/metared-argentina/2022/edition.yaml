@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: metared-argentina-2022
+competition_id: metared-argentina
+year: 2022
+name: MetaRed CTF Argentina 2022 - 1st Stage
+status: completed
+verification: verified
+dates:
+  start: '2022-09-26'
+  end: '2022-09-27'
+statistics:
+  participant_count: 44
+  challenge_count: null
+references:
+- title: CTFtime event 1746
+  url: https://ctftime.org/event/1746/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: MetaRed stage 1 2022 writeup
+  url: https://github.com/nullcasa/ctf-metared-stage1-2022
+  type: writeup
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: First stage of the MetaRed International CTF 2022, organized by MetaRed Argentina
+  with CERTUNLP. The linked repository contains a writeup, not the full challenge
+  set.

@@ -1,0 +1,41 @@
+schema_version: '1.0'
+id: prectf
+competition_id: ekoparty
+edition_year: 2020
+division_id: null
+name: EKOPARTY PRECTF 2020
+original_name: EKOPARTY PRECTF 2020
+sequence: 1
+type: preliminary
+delivery: online
+description: Pre-event CTF published by NULL Life and GH Security Lab.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: EKOPARTY 2020 pre-CTF scoreboard (archived)
+  url: https://web.archive.org/web/20200804172650/https://ctf.ekoparty.org/prectf-scoreboard
+  type: official_website
+  accessed: '2026-12-13'
+- title: Ekoparty 2020 PRE-CTF writeups (maurom)
+  url: https://github.com/maurom/ekoparty-prectf-2020-writeups
+  type: writeup
+  accessed: '2026-12-13'
+- title: 'CTF-Writeups: Ekoparty Pre-CTF 2020 (estebancano-dev)'
+  url: https://github.com/estebancano-dev/CTF-Writeups/tree/master/20200626%20Ekoparty%20Pre-CTF
+  type: writeup
+  accessed: '2026-12-13'
+- title: EkoParty 2020 Pre-CTF challenge solutions (xXPyHack3dXx)
+  url: https://github.com/xXPyHack3dXx/eko-welcome
+  type: writeup
+  accessed: '2026-12-13'
+verification: corroborated
+notes: A separate pre-event CTF ran on the ctf.ekoparty.org platform. The archived
+  /prectf-scoreboard page and participant writeups identify it as EKOPARTY PRECTF
+  2020 and attribute the challenges to NULL Life and GH Security Lab. The event dates
+  are not published in the sources examined; the estebancano-dev writeup directory
+  is named 20200626, but that date is not corroborated. No challenge materials are
+  archived because redistribution is unknown.

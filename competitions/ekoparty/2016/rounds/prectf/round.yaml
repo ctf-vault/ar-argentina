@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: prectf
+competition_id: ekoparty
+edition_year: 2016
+division_id: null
+name: EKOPARTY PRECTF 2016
+original_name: EKOPARTY PRECTF 2016
+sequence: 1
+type: preliminary
+delivery: null
+description: Pre-event CTF published by NULL Life. The repository does not record
+  event dates.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 4
+  participant_count: null
+references:
+- title: 'NULL Life: EKOPARTY PRECTF 2016'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: The four challenges under challenges/ in the official repository are archived.
+  The repository's solutions/ directory was not copied because the README states that
+  solutions are copyrighted by their authors. The upstream GPL-3.0 LICENSE is preserved
+  at this round directory. The relationship to the main 2016 CTF is inferred from
+  the PRECTF name and shared NULL Life ownership; the repository publishes no dates.

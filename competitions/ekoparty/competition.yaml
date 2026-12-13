@@ -6,25 +6,84 @@ organizer:
   name: NULL Life
   website: null
 website: https://ctf.ekoparty.org/
-description: EKOPARTY is a capture-the-flag competition organised by NULL Life. The archive contains 1 edition(s), from 2024 to 2024.
+description: EKOPARTY is a capture-the-flag competition organised by NULL Life. The
+  archive records editions in 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, and
+  2024; an Ekoparty CTF is also documented at some level for every year from 2013
+  to 2024, but the 2013 and 2014 organizer is unresolved.
 metadata:
-  established_year: 2024
-  recurring: false
+  established_year: 2015
+  recurring: true
   formats:
   - jeopardy
-status: inactive
+status: unknown
 verification: verified
 references:
 - title: CTFtime competition page
   url: https://ctftime.org/ctf/121/
   type: third_party_archive
-  accessed: '2026-12-05'
-- title: CTFtime event 2507
-  url: https://ctftime.org/event/2507/
-  type: third_party_archive
-  accessed: '2026-12-05'
-- title: Archive directory
+  accessed: '2026-12-13'
+- title: Official EKOPARTY CTF site
+  url: https://ctf.ekoparty.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: 'sajjadium CTF Archives: EKOPARTY'
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/EKOPARTY
   type: third_party_archive
-  accessed: '2026-12-05'
-notes: Country manually reviewed and corrected.
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY CTF 2015'
+  url: https://github.com/NULL-Life/ekoparty-ctf-2015
+  type: official_repository
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY PRECTF 2015'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2015
+  type: official_repository
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY PRECTF 2016'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016
+  type: official_repository
+  accessed: '2026-12-13'
+- title: EKOPARTY 2018 CTF page (archived)
+  url: https://web.archive.org/web/20180610001029/http://ekoparty.org/ctf.php
+  type: official_website
+  accessed: '2026-12-13'
+- title: EKOPARTY CTF 2018 site (archived)
+  url: https://web.archive.org/web/20181116093404/https://ctf.ekoparty.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTF page (official, 2023)
+  url: https://ekoparty.org/eko2023-ctf/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Main CTF 2024 announcement (tenth consecutive year)
+  url: https://ekoparty.org/2024/10/09/main-ctf-2024/
+  type: official_website
+  accessed: '2026-12-13'
+- title: NULL Life team site
+  url: http://www.null-life.com/
+  type: official_website
+  accessed: '2026-12-13'
+- title: 'CTF ekoparty2013 (archived)'
+  url: https://web.archive.org/web/20130928080634/http://blog.ekoparty.org/2013/09/ctf-ekoparty2013.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'CTF ekoparty 2013 signup page (archived)'
+  url: https://web.archive.org/web/20130926221718/http://www.ekoparty.org/ctf-signup.php
+  type: official_website
+  accessed: '2026-12-13'
+notes: The 2015, 2017, 2018, 2019, 2020, 2022, and 2023 editions are metadata-only
+  records; challenge files are not imported unless a source with established redistribution
+  rights exists. The 2016 edition archives only the separate PRECTF round. The 2018
+  edition was reconstructed from archived official Ekoparty pages, which document the
+  pre-CTF and main CTF, and from the 2019 CTFtime event's description of itself as
+  the fifth edition. CTFtime has no EKOPARTY event for 2018 or 2021. The official Main
+  CTF 2024 announcement says 2024 was the tenth consecutive year that NullLife ran
+  the main CTF, which is consistent with editions in every year from 2015 to 2024.
+  The official 2023 CTF page credits the Main CTF to Null Life. A 2014 pre-CTF and
+  a 2014 main CTF are documented by archived Ekoparty pages, but the pre-CTF was produced
+  by CSIETE and the main CTF organizer is unresolved, so the 2014 edition remains a
+  candidate pending a scope review. The archived official blog documents an onsite
+  2013 CTF with 18 jeopardy challenges and an official ctf-signup.php page, but no
+  2013 organizer, scoreboard, or challenge archive is documented, so 2013 is also a
+  candidate. Earlier years are not recorded. The 2025 and 2026 CTFs are tracked in research/candidates.yaml
+  because the official Ekoparty pages attribute their production to Hack in Cariri,
+  a Brazilian community. Country manually reviewed and corrected.

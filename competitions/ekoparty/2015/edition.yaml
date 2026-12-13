@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ekoparty-2015
+competition_id: ekoparty
+year: 2015
+name: EKOPARTY CTF 2015
+status: completed
+verification: verified
+dates:
+  start: '2015-10-22'
+  end: '2015-10-23'
+statistics:
+  participant_count: 81
+  challenge_count: null
+references:
+- title: CTFtime event 247
+  url: https://ctftime.org/event/247/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY CTF 2015'
+  url: https://github.com/NULL-Life/ekoparty-ctf-2015
+  type: official_repository
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY PRECTF 2015'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2015
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. The official NULL Life repositories for the 2015 CTF
+  and pre-CTF publish only a README and a license, so no challenge files were imported.
+  Redistribution status for other sources is unknown.

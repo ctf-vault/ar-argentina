@@ -1,0 +1,36 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2022
+division_id: null
+name: Main
+original_name: '2022'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2022-11-02'
+  end: '2022-11-04'
+statistics:
+  challenge_count: null
+  participant_count: 129
+references:
+- title: CTFtime event 1790
+  url: https://ctftime.org/event/1790/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF challenge contracts
+  url: https://github.com/pratraut/eko2022
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF solutions
+  url: https://github.com/juancito-dev/eko-2022-ctf-solutions
+  type: writeup
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF solutions with Ape and Vyper
+  url: https://github.com/0xJCN/EKO-2022-CTF
+  type: writeup
+  accessed: '2026-12-13'
+verification: verified
+notes: Main CTF stage. No challenge materials are archived for this round.

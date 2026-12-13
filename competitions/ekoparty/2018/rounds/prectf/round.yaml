@@ -1,0 +1,31 @@
+schema_version: '1.0'
+id: prectf
+competition_id: ekoparty
+edition_year: 2018
+division_id: null
+name: EKOPARTY PRECTF 2018
+original_name: Pre CTF
+sequence: 1
+type: preliminary
+delivery: online
+description: One-week online jeopardy pre-CTF announced on the official Ekoparty CTF
+  page.
+dates:
+  start: '2018-09-12'
+  end: '2018-09-19'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: EKOPARTY 2018 CTF page (archived)
+  url: https://web.archive.org/web/20180610001029/http://ekoparty.org/ctf.php
+  type: official_website
+  accessed: '2026-12-13'
+verification: corroborated
+notes: The official page states that the pre-CTF was an online jeopardy game lasting
+  one week, from 12 to 19 September 2018 (GMT-3). The dates were announced in the June
+  2018 snapshot of the page; the published schedule was confirmed by later snapshots
+  but not found in a post-event announcement. The round is recorded as a preliminary
+  stage because the page separates the online pre-CTF from the CTF played during the
+  conference. No challenge repository or scoreboard with established redistribution
+  was found.

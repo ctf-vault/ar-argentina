@@ -1,0 +1,59 @@
+schema_version: '1.0'
+id: ekoparty-2016-prectf-uncategorized-001
+name: backdoor
+slug: 001-backdoor
+original_name: backdoor
+competition_id: ekoparty
+edition_year: 2016
+division_id: null
+round_id: prectf
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null-life-ekoparty-prectf-2016
+  source_type: git
+  repository: https://github.com/NULL-Life/ekoparty-prectf-2016
+  commit: 37ea47209c58965c13d68f0ab6b8a606de4b47ed
+  original_path: challenges/backdoor
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: backdoor
+    algorithm: sha256
+    value: ce45cf299c17846797e7b6a2e7729f9d4976993be71cd0b77471644bcef4ea74
+  - path: hints.txt
+    algorithm: sha256
+    value: 3e0a4f19a61e4ae800a7e71efee3cdb1bea74721e2c4017fcdc598022b8599fc
+licensing:
+  declared_license: GPL-3.0-only
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: NULL Life - EKOPARTY PRECTF 2016
+  permission_reference: https://github.com/NULL-Life/ekoparty-prectf-2016/blob/37ea47209c58965c13d68f0ab6b8a606de4b47ed/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge directory
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016/tree/37ea47209c58965c13d68f0ab6b8a606de4b47ed/challenges/backdoor
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: The organizer does not publish a category or description for this challenge,
+  so it is archived under uncategorized. Only the challenges/ directory of the official
+  repository was imported; its solutions/ directory is copyrighted by the solution
+  authors and was not copied.

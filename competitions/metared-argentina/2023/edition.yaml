@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: metared-argentina-2023
+competition_id: metared-argentina
+year: 2023
+name: MetaRed CTF Argentina 2023 - 3rd Stage
+status: completed
+verification: verified
+dates:
+  start: '2023-10-25'
+  end: '2023-10-26'
+statistics:
+  participant_count: 38
+  challenge_count: null
+references:
+- title: CTFtime event 2107
+  url: https://ctftime.org/event/2107/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: CTFtime lists this edition twice (events 2107 and 2108, with 38 and 11 participants).
+  Event 2107 is used as the canonical record. Its description calls the event the
+  1st stage while the title and URL say 3rd stage; the title is used here. No public
+  challenge archive with established redistribution is known.

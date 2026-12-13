@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: ekoparty
+edition_year: 2016
+division_id: null
+name: Main
+original_name: '2016'
+sequence: 2
+type: other
+delivery: online
+description: null
+dates:
+  start: '2016-10-26'
+  end: '2016-10-28'
+statistics:
+  challenge_count: null
+  participant_count: 131
+references:
+- title: CTFtime event 342
+  url: https://ctftime.org/event/342/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY PRECTF 2016'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016
+  type: official_repository
+  accessed: '2026-12-13'
+verification: verified
+notes: Main CTF stage. Only the separate PRECTF round is archived.

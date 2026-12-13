@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: ekoparty-2022
+competition_id: ekoparty
+year: 2022
+name: EKOPARTY CTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-11-02'
+  end: '2022-11-04'
+statistics:
+  participant_count: 129
+  challenge_count: null
+references:
+- title: CTFtime event 1790
+  url: https://ctftime.org/event/1790/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF challenge contracts
+  url: https://github.com/pratraut/eko2022
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF solutions
+  url: https://github.com/juancito-dev/eko-2022-ctf-solutions
+  type: writeup
+  accessed: '2026-12-13'
+- title: EKO 2022 CTF solutions with Ape and Vyper
+  url: https://github.com/0xJCN/EKO-2022-CTF
+  type: writeup
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Metadata-only edition. Public challenge and solution repositories are registered
+  as sources, but challenge files are not imported because redistribution of the challenge
+  contracts has not been established.

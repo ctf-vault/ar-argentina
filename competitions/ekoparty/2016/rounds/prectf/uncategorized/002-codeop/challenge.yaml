@@ -1,0 +1,59 @@
+schema_version: '1.0'
+id: ekoparty-2016-prectf-uncategorized-002
+name: codeop
+slug: 002-codeop
+original_name: codeop
+competition_id: ekoparty
+edition_year: 2016
+division_id: null
+round_id: prectf
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null-life-ekoparty-prectf-2016
+  source_type: git
+  repository: https://github.com/NULL-Life/ekoparty-prectf-2016
+  commit: 37ea47209c58965c13d68f0ab6b8a606de4b47ed
+  original_path: challenges/codeop
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: hints.txt
+    algorithm: sha256
+    value: b1aad8d98ebd4da4797a4e60b8ca36624641070fc3f1709c4192b1399b4f6a2b
+  - path: opc
+    algorithm: sha256
+    value: 1aeaa2b0268bcc0377deeaaef601fa6a6dec82c9eb2d3289a8776062eccb0cb7
+licensing:
+  declared_license: GPL-3.0-only
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: NULL Life - EKOPARTY PRECTF 2016
+  permission_reference: https://github.com/NULL-Life/ekoparty-prectf-2016/blob/37ea47209c58965c13d68f0ab6b8a606de4b47ed/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge directory
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016/tree/37ea47209c58965c13d68f0ab6b8a606de4b47ed/challenges/codeop
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: The organizer does not publish a category or description for this challenge,
+  so it is archived under uncategorized. Only the challenges/ directory of the official
+  repository was imported; its solutions/ directory is copyrighted by the solution
+  authors and was not copied.

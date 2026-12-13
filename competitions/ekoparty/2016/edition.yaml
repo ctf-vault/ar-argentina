@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: ekoparty-2016
+competition_id: ekoparty
+year: 2016
+name: EKOPARTY CTF 2016
+status: completed
+verification: verified
+dates:
+  start: '2016-10-26'
+  end: '2016-10-28'
+statistics:
+  participant_count: 131
+  challenge_count: null
+references:
+- title: CTFtime event 342
+  url: https://ctftime.org/event/342/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: 'NULL Life: EKOPARTY PRECTF 2016'
+  url: https://github.com/NULL-Life/ekoparty-prectf-2016
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: The separate EKOPARTY PRECTF 2016 challenges published by NULL Life are archived
+  under the prectf round (GPL-3.0). Main CTF challenge materials are not archived
+  because redistribution has not been established.

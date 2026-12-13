@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: metared-argentina
+name: MetaRed Argentina
+country: AR
+organizer:
+  name: CERTUNLP
+  website: https://www.cert.unlp.edu.ar/
+website: https://ctf.cert.unlp.edu.ar/
+description: MetaRed Argentina is the Argentine stage of the CTF Internacional MetaRed,
+  organized by CERTUNLP at the Universidad Nacional de La Plata. The archive records
+  editions in 2020, 2021, 2022, 2023, 2024, and 2025.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: 'CTFtime competition page: CTF Internacional MetaRed'
+  url: https://ctftime.org/ctf/653/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: CERTUNLP MetaRed CTF site
+  url: https://ctf.cert.unlp.edu.ar/
+  type: official_website
+  accessed: '2026-12-13'
+- title: MetaRed global CTF page
+  url: https://www.metared.org/global/ctf.html
+  type: official_website
+  accessed: '2026-12-13'
+- title: CERTUNLP
+  url: https://www.cert.unlp.edu.ar/
+  type: official_website
+  accessed: '2026-12-13'
+notes: Only Argentine stages are recorded; other MetaRed country stages are out of
+  scope. CTFtime lists SYPER as the organizer of the 2020 and 2021 stages, but both
+  event descriptions identify the Argentine MetaRed stage and the Universidad Nacional
+  de La Plata. The 2023 series has duplicate CTFtime records (events 2107 and 2108);
+  event 2107 is used as the canonical record. No challenge files were imported because
+  the available challenge sources do not establish redistribution rights for the individual
+  challenges.
